@@ -1,0 +1,14 @@
+# pipeline inputs/caches (large, reproducible)
+pipeline/cache/
+__pycache__/
+*.pyc
+
+# web
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+
+# local tooling
+.claude/
+.DS_Store
+Thumbs.db
